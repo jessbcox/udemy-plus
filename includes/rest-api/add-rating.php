@@ -40,7 +40,7 @@ function up_rest_api_add_rating_handler($request) {
     WHERE post_id=%d", $postID
   )), 1);
 
-  update_post_meta($postID, 'recipe_ratings', $avgRating);
+  update_post_meta($postID, 'recipe_rating', $avgRating);
 
   do_action('recipe-rated', [
     'postID'=> $postID,

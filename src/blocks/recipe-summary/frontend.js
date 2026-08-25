@@ -42,6 +42,11 @@ function RecipeRating(props) {
 
 document.addEventListener('DOMContentLoaded', () => {
   const block = document.querySelector('#recipe-rating')
+
+  if (!block) {
+    return
+  }
+
   const postID = parseInt(block.dataset.postId)
   const avgRating = parseFloat(block.dataset.avgRating)
   const loggedIn = !!block.dataset.loggedIn
