@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/WordPress/gutenberg/trunk/schemas/json/block.json",
+  "apiVersion": 3,
+  "name": "udemy-plus/team-members-group",
+  "title": "Team Members Group",
+  "category": "text",
+  "description": "Adds a group for adding team members",
+  "textdomain": "udemy-plus",
+  "attributes": {
+    "columns": {
+      "type": "number",
+      "default": 3
+    },
+    "imageShape": {
+      "type": "string",
+      "default": "hexagon"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css",
+  "providesContext": {
+    "udemy-plus/image-shape" : "imageShape"
+  },
+  "example": {
+    "attributes": {
+      "columns": 2
+    },
+    "innerBlocks": [
+      {
+        "name": "udemy-plus/team-member",
+        "attributes": {
+          "name": "John Doe",
+          "title": "CEO of Udemy",
+          "bio": "This is a short description of the team member.",
+          "imgURL": "https://picsum.photos/100"
+        }
+      },
+      {
+        "name": "udemy-plus/team-member",
+        "attributes": {
+          "name": "Jane Doe",
+          "title": "CEO of Udemy",
+          "bio": "This is a short description of the team member.",
+          "imgURL": "https://picsum.photos/101"
+        }
+      }
+    ]
+  }
+}
