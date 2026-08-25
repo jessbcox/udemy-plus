@@ -62,7 +62,7 @@ function up_recipe_post_type() {
 		'default' => '#'
 	]);
 
-	register_post_meta('recipe', 'recipe_ratings', [
+	register_post_meta('recipe', 'recipe_rating', [
 		'type'=> 'number',
 		'description'=> __('The rating for a recipe','udemy-plus'),
 		'single' => true,

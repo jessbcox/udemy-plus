@@ -18,7 +18,7 @@ function up_recipe_summary_render_cb($atts, $content, $block) {
     $cuisines .= "<a href='{$url}' target='_blank'>{$term->name}</a>{$comma} ";
   }
 
-  $rating = get_post_meta($postID, 'recipe_ratings', true);
+  $rating = get_post_meta($postID, 'recipe_rating', true);
 
   global $wpdb;
   $userID = get_current_user_id();

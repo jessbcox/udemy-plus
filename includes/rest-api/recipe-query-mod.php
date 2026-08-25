@@ -5,7 +5,7 @@ function up_rest_recipe_query($args, $request) {
 
     if (isset($orderBy)) {
       $args['orderby'] = 'meta_value_num';
-      $args['meta_key'] = 'recipe_ratings';
+      $args['meta_key'] = 'recipe_rating';
     }
 
     return $args;

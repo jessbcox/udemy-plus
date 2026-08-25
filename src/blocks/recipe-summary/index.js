@@ -42,7 +42,7 @@ registerBlockType('udemy-plus/recipe-summary', {
       const { getCurrentPostAttribute } = select('core/editor')
 
       return {
-        rating: getCurrentPostAttribute('meta').recipe_ratings
+        rating: getCurrentPostAttribute('meta').recipe_rating
       }
     })
 

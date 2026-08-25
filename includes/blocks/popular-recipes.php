@@ -10,7 +10,7 @@ function up_popular_recipes_render_cb($atts) {
         'post_type' => 'recipe',
         'posts_per_page' => $atts["count"],
         'orderby' => 'meta_value_num',
-        'meta_key' => 'recipe_ratings',
+        'meta_key' => 'recipe_rating',
         'order' => 'DESC'
     ];
 

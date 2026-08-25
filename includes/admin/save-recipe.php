@@ -5,7 +5,7 @@ function up_save_post_recipe($postID) {
     return;
   }
 
-  $rating = get_post_meta($postID, 'recipe_ratings', true);
+  $rating = get_post_meta($postID, 'recipe_rating', true);
   $rating = empty($rating) ? 0: floatval($rating);
 
   update_post_meta($postID, 'recipe_rating', $rating);
