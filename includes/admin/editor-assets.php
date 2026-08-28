@@ -3,7 +3,7 @@
 function up_enqueue_block_editor_assets() {
   $current_screen = get_current_screen();
 
-  if ($current_screen->base == "appearance_page_gutenberg-edit-site") {
+  if ($current_screen->base == "site-editor") {
     return;
   }
 

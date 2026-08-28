@@ -11,13 +11,12 @@ function up_header_tools_render_cb($atts) {
     <?php
     if ($atts['showAuth']) {
       ?>
-      <a class="signin-link <?php echo $openClass; ?>" href="#">
+      <a class="signin-link <?php echo $openClass; ?>" <?php echo (!$user->exists() ? 'href="#"' : ''); ?>>
         <div class="signin-icon">
           <i class="bi bi-person-circle"></i>
         </div>
         <div class="signin-text">
           <small>Hello, <?php echo $name; ?></small>
-          My Account
         </div>
       </a>
       <?php

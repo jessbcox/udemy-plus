@@ -40,7 +40,7 @@ function up_recipe_post_type() {
 		'has_archive'        => true,
 		'hierarchical'       => false,
 		'menu_position'      => 20,
-		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'excerpt', 'custom-fields' ),
+		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'excerpt', 'custom-fields', 'comments' ),
     'show_in_rest'       => true,
     'description'        => __('A custom post type for recipes', 'udemy-plus'),
     'taxonomies'         => ['category', 'post_tag']
